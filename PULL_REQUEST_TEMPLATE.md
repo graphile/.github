@@ -27,7 +27,7 @@
 - [ ] I have added this feature to 'Pending' in the `RELEASE_NOTES.md` file (if one exists).
 - [ ] If this is a breaking change I've explained why.
 - [ ] I have disclosed the extent of any AI/LLM involvement in preparing this pull request, using the appropriate classification from https://inputfrom.ai/
-- [ ] I have personally reviewed the contents of this issue and verified any claims made with the assistance of AI.
+- [ ] I have personally reviewed the contents of this pull request and verified any changes made with the assistance of AI.
 
 <!-- For some Graphile projects the documentation is the README.md file, for
       others please see https://github.com/graphile/graphile.github.io -->
