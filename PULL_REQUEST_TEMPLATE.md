@@ -12,6 +12,10 @@
 
 <!-- Detail any impact on security of this PR, or put 'unknown' if not known -->
 
+## AI use classification 
+
+<!-- Choose the appropriate classification from https://inputfrom.ai/ and explain what you used the AI for, if applicable --> 
+
 ## Checklist
 
 <!-- If this PR is work in progress, please open it as a "Draft PR". -->
@@ -22,6 +26,8 @@
 - [ ] I have detailed the new feature in the relevant documentation.
 - [ ] I have added this feature to 'Pending' in the `RELEASE_NOTES.md` file (if one exists).
 - [ ] If this is a breaking change I've explained why.
+- [ ] I have disclosed the extent of any AI/LLM involvement in preparing this pull request, using the appropriate classification from https://inputfrom.ai/
+- [ ] I have personally reviewed the contents of this pull request and verified any changes made with the assistance of AI.
 
 <!-- For some Graphile projects the documentation is the README.md file, for
       others please see https://github.com/graphile/graphile.github.io -->
