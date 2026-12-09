@@ -9,9 +9,18 @@ labels: "🐛 bug"
 <!-- Before opening an issue: if you use `npm` try running `yarn` instead; if
       you run `yarn`, please try running `npx yarn-deduplicate && yarn`. -->
 
+### Checklist
+
+- [ ] I have personally reviewed the contents of this issue and verified any claims made with the assistance of AI.
+- [ ] I have disclosed the extent of any AI/LLM involvement in preparing this issue, using the appropriate classification from https://inputfrom.ai/, and explained what I used AI for, if applicable.
+
 ### Summary
 
 <!-- A brief summary of the problem. -->
+
+### AI use
+
+<!-- Select the appropriate AI use classification from https://inputfrom.ai and explain how you used it in the preparation of this issue. -->
 
 ### Steps to reproduce
 
